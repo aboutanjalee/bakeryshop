@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Étoile Artisan Bakery & Café | Fresh Daily Pastries & Custom Cakes</title>
+  <meta name="description" content="Award-winning artisan bakery specializing in 36-hour wild sourdough breads, flaky French pastries, custom celebration cakes, and specialty coffee." />
+  <meta name="theme-color" content="#D97706" />
+
+  <!-- Open Graph / Social Media Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="L'Étoile Artisan Bakery & Café" />
+  <meta property="og:description" content="Fresh 36-hour wild sourdough, 81-layer French croissants, and custom celebration cakes." />
+  <meta property="og:image" content="assets/images/hero_bakery.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="L'Étoile Artisan Bakery & Café" />
+  <meta name="twitter:description" content="Handcrafted artisan sourdough, French pastries & custom cakes." />
+  <meta name="twitter:image" content="assets/images/hero_bakery.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥖</text></svg>">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">🥖</div>
+        <span>L'Étoile</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#custom-cakes" class="nav-link">Custom Cakes</a></li>
+        <li><a href="#about" class="nav-link">Our Craft</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#store-info" class="nav-link">Visit Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="btn-icon" aria-label="Toggle Theme">🌙</button>
+        <button class="btn-icon cart-btn" onclick="toggleCartDrawer()" aria-label="Shopping Cart">
+          🛍️
+          <span class="cart-count" id="cartBadge">0</span>
+        </button>
+        <button class="btn btn-primary" onclick="location.href='#custom-cakes'">Order Custom Cake</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge badge-primary">✨ Freshly Baked Daily at 6:00 AM</div>
+          <h1 class="hero-title">Artisan Breads & <span class="text-gradient">Handcrafted</span> Pastries</h1>
+          <p class="hero-subtitle">
+            Baked with 100% organic heritage flours, natural wild sourdough starter, and pure French butter. Experience warmth and tradition in every bite.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Menu 🥐</a>
+            <a href="#custom-cakes" class="btn btn-secondary">Build a Cake 🎂</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">36h+</span>
+              <span class="stat-label">Slow Fermentation</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Organic Ingredients</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">500+ Local Reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="assets/images/hero_bakery.png" alt="Artisan Bakery Table Display" />
+          </div>
+
+          <!-- Floating Badges -->
+          <div class="floating-card floating-card-1">
+            <div class="floating-icon">🌾</div>
+            <div class="floating-text">
+              <h4>Wild Starter Sourdough</h4>
+              <p>Natural 12-Year Starter</p>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-2">
+            <div class="floating-icon">🧈</div>
+            <div class="floating-text">
+              <h4>81-Layer Croissants</h4>
+              <p>Imported Normandy Butter</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS BAR -->
+    <section class="highlights-bar">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <div class="highlight-icon">🔥</div>
+          <div class="highlight-text">
+            <h4>Stone Hearth Oven</h4>
+            <p>Traditional deck baking</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon">🌱</div>
+          <div class="highlight-text">
+            <h4>Gluten-Free & Vegan</h4>
+            <p>Dedicated dietary options</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon">🛵</div>
+          <div class="highlight-text">
+            <h4>Local Express Pickup</h4>
+            <p>Ready in 20 mins</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon">☕</div>
+          <div class="highlight-text">
+            <h4>Specialty Espresso</h4>
+            <p>Single-origin roasts</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MENU SECTION -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-primary">Baked Fresh Everyday</span>
+          <h2 class="section-title">Our Daily Bakery Menu</h2>
+          <p class="section-subtitle">Browse our selection of freshly baked sourdough loaves, flaky croissants, fine tarts, and specialty drinks.</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-search-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-input" placeholder="Search croissants, sourdough, cakes..." onkeyup="handleSearch(event)" />
+          </div>
+
+          <div class="category-tabs">
+            <button class="tab-btn active" onclick="filterMenu('all', this)">All Items</button>
+            <button class="tab-btn" onclick="filterMenu('breads', this)">🥖 Breads</button>
+            <button class="tab-btn" onclick="filterMenu('pastries', this)">🥐 Pastries</button>
+            <button class="tab-btn" onclick="filterMenu('cakes', this)">🎂 Cakes</button>
+            <button class="tab-btn" onclick="filterMenu('drinks', this)">☕ Drinks</button>
+            <button class="tab-btn" onclick="filterMenu('dietary', this)">🌾 Gluten-Free</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Dynamically Rendered via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM CAKE CONFIGURATOR -->
+    <section id="custom-cakes" class="section builder-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-accent">Interactive Builder</span>
+          <h2 class="section-title">Design Your Custom Cake</h2>
+          <p class="section-subtitle">Customize your celebration cake tier count, sponge base, artisanal fillings, and personalized inscription.</p>
+        </div>
+
+        <div class="builder-card">
+          <div class="builder-form-wrapper">
+            <!-- Tier Selection -->
+            <div class="form-group">
+              <label class="form-label">1. Select Cake Tiers</label>
+              <div class="option-grid">
+                <div class="option-card selected" data-tier="1" onclick="selectTier(1, this)">
+                  <div class="opt-title">1 Tier</div>
+                  <div class="opt-price">Serves 8-12</div>
+                </div>
+                <div class="option-card" data-tier="2" onclick="selectTier(2, this)">
+                  <div class="opt-title">2 Tiers</div>
+                  <div class="opt-price">Serves 20-28</div>
+                </div>
+                <div class="option-card" data-tier="3" onclick="selectTier(3, this)">
+                  <div class="opt-title">3 Tiers</div>
+                  <div class="opt-price">Serves 40-50</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flavor Base -->
+            <div class="form-group">
+              <label class="form-label">2. Sponge Base Flavor</label>
+              <div class="option-grid">
+                <div class="option-card selected" data-flavor="vanilla" onclick="selectFlavor('Vanilla Bean', this)">
+                  <div class="opt-title">Madagascar Vanilla</div>
+                </div>
+                <div class="option-card" data-flavor="chocolate" onclick="selectFlavor('Dark Chocolate', this)">
+                  <div class="opt-title">Belgian Chocolate</div>
+                </div>
+                <div class="option-card" data-flavor="redvelvet" onclick="selectFlavor('Red Velvet', this)">
+                  <div class="opt-title">Classic Red Velvet</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Filling -->
+            <div class="form-group">
+              <label class="form-label">3. Artisanal Filling</label>
+              <div class="option-grid">
+                <div class="option-card selected" data-filling="berry" onclick="selectFilling('Wild Raspberry Compote', this)">
+                  <div class="opt-title">Raspberry Compote</div>
+                </div>
+                <div class="option-card" data-filling="saltedcaramel" onclick="selectFilling('Salted Caramel Ganache', this)">
+                  <div class="opt-title">Salted Caramel</div>
+                </div>
+                <div class="option-card" data-filling="lemon" onclick="selectFilling('Lemon Passionfruit Curd', this)">
+                  <div class="opt-title">Lemon Curd</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Custom Message -->
+            <div class="form-group">
+              <label class="form-label">4. Personal Cake Inscription (Optional)</label>
+              <input type="text" id="cakeCustomMessage" class="search-input" style="padding-left: 20px;" placeholder="e.g. 'Happy 30th Birthday Emma! 🎉'" />
+            </div>
+          </div>
+
+          <!-- Live Visual Preview & Price -->
+          <div class="builder-preview-wrapper">
+            <div class="cake-visual-display" id="cakeVisualDisplay">
+              <span class="cake-topper">🌸</span>
+              <div class="cake-layer-visual cake-layer-1">Base Tier</div>
+            </div>
+
+            <div class="price-box">
+              <div class="price-box-title">Estimated Custom Cake Quote</div>
+              <div class="price-box-amount" id="cakeTotalPrice">$45.00</div>
+              <button class="btn btn-primary" style="width: 100%;" onclick="addCustomCakeToCart()">Add Custom Cake to Order 🎂</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / ARTISAN TRADITION -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-image-stack">
+          <img src="assets/images/hero_bakery.png" alt="Baker shaping sourdough" class="about-img-main" />
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Fresh sourdough loaf" class="about-img-sub" />
+        </div>
+
+        <div class="about-content">
+          <span class="badge badge-primary">Est. 2012</span>
+          <h2 class="section-title">Rooted in Heritage & Craftsmanship</h2>
+          <p>
+            At L'Étoile Bakery, we believe that true baking is a harmony of time, patience, and unyielding quality. Founded by Master Baker Jean-Luc Martin, our bakery honors classic French stone-hearth baking traditions while embracing modern flavor inspirations.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-box">
+              <h4>🌾 100% Organic Flour</h4>
+              <p>Milled locally from single-origin heritage wheat grains.</p>
+            </div>
+            <div class="feature-box">
+              <h4>⏳ 36-Hour Ferment</h4>
+              <p>Deep flavor complexity and enhanced digestability.</p>
+            </div>
+            <div class="feature-box">
+              <h4>🧈 Grade AA Butter</h4>
+              <p>Laminated daily for crisp golden flaky layers.</p>
+            </div>
+            <div class="feature-box">
+              <h4>❤️ Made With Passion</h4>
+              <p>Every loaf and pastry is hand-shaped with love.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY LIGHTBOX -->
+    <section id="gallery" class="section" style="background: var(--surface-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-primary">Visual Showcase</span>
+          <h2 class="section-title">Moments From Our Oven</h2>
+          <p class="section-subtitle">A glimpse into our daily morning bakes and handcrafted celebration creations.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Crusty Sourdough" />
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h4>Golden Country Sourdough</h4>
+                <p>Wild starter crust</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Butter Croissants" />
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h4>French Butter Croissants</h4>
+                <p>Golden flaky layers</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c13136?auto=format&fit=crop&w=600&q=80" alt="Floral Celebration Cake" />
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h4>Botanical Tiered Cake</h4>
+                <p>Edible flower details</p>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=600&q=80" alt="Assorted Macarons" />
+            <div class="gallery-overlay">
+              <div class="gallery-info">
+                <h4>Parisian Macarons</h4>
+                <p>Pistachio & Berry</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS & REVIEWS -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-accent">Community Love</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+          <p class="section-subtitle">Hear from sourdough enthusiasts, coffee lovers, and event hosts.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Hands down the best sourdough in town. The crust is delightfully crispy and the interior is so soft and airy. We get a fresh loaf every Saturday!"</p>
+            <div class="review-author">
+              <div class="author-avatar">SC</div>
+              <div class="author-info">
+                <h4>Sophia Chen</h4>
+                <p>Verified Local Foodie</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"L'Étoile crafted our 3-tier wedding cake and it was absolute perfection! Not only was it stunning, but the wild raspberry compote filling was divine."</p>
+            <div class="review-author">
+              <div class="author-avatar">MR</div>
+              <div class="author-info">
+                <h4>Marcus & Rose</h4>
+                <p>Wedding Cake Client</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Their oat milk flat white combined with a warm Pain au Chocolat is my morning ritual. Friendly staff and cozy rustic ambiance!"</p>
+            <div class="review-author">
+              <div class="author-avatar">EL</div>
+              <div class="author-info">
+                <h4>Elena Laurent</h4>
+                <p>Daily Regular</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE INFO & HOURS -->
+    <section id="store-info" class="section" style="padding-bottom: 100px;">
+      <div class="container store-grid">
+        <div class="store-info-content">
+          <span id="storeStatusBadge" class="status-badge status-open">
+            <span class="status-dot"></span> Open Now • Closes at 7:00 PM
+          </span>
+
+          <h2 class="section-title">Visit Our Bakery & Cafe</h2>
+          <p style="color: var(--text-muted);">Stop by for warm morning pastries straight from our stone hearth oven, or schedule a pickup for your weekend order.</p>
+
+          <div class="hours-list">
+            <div class="hours-row today">
+              <span>Monday – Friday</span>
+              <span>6:00 AM – 7:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span>Saturday</span>
+              <span>7:00 AM – 6:00 PM</span>
+            </div>
+            <div class="hours-row">
+              <span>Sunday</span>
+              <span>7:00 AM – 4:00 PM</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 24px; margin-top: 10px;">
+            <div>
+              <h4 style="font-size: 0.95rem; font-weight: 700;">📍 Address</h4>
+              <p style="font-size: 0.88rem; color: var(--text-muted);">482 Artisan Way, Bakery District</p>
+            </div>
+            <div>
+              <h4 style="font-size: 0.95rem; font-weight: 700;">📞 Contact</h4>
+              <p style="font-size: 0.88rem; color: var(--text-muted);">(555) 839-2253</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="store-map-placeholder">
+          <div class="map-icon">🗺️</div>
+          <h3>Interactive Bakery Locator</h3>
+          <p style="font-size: 0.88rem; opacity: 0.8;">Located in the heart of the Artisan District with convenient street parking and patio seating.</p>
+          <button class="btn btn-outline" style="color: white; border-color: white;" onclick="showToast('📍 Directing to Map Navigation!')">Get Directions</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" style="color: white;">
+            <div class="logo-icon">🥖</div>
+            <span>L'Étoile Bakery</span>
+          </a>
+          <p>Handcrafted sourdough breads, laminated French pastries, and custom celebration cakes made fresh daily.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Daily Menu</a></li>
+            <li><a href="#custom-cakes">Custom Cakes</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#gallery">Bakery Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Dietary</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Wild Sourdough</a></li>
+            <li><a href="#menu">Vegan Pastries</a></li>
+            <li><a href="#menu">Gluten-Free Tarts</a></li>
+            <li><a href="#menu">Organic Roasts</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Bakery Newsletter</h4>
+          <p style="font-size: 0.85rem; color: #A39791;">Subscribe for fresh weekend special drops and secret menu updates!</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Subscribed to Bakery Newsletter! 🥐');">
+            <input type="email" class="newsletter-input" placeholder="Your email..." required />
+            <button type="submit" class="btn btn-primary" style="padding: 10px 18px;">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 L'Étoile Artisan Bakery & Café. All rights reserved.</span>
+        <span>Crafted with ❤️ and sourdough starter.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER OVERLAY -->
+  <div class="cart-drawer-overlay" id="cartOverlay" onclick="toggleCartDrawer()"></div>
+  
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3 style="font-size: 1.2rem;">Your Bakery Order</h3>
+      <button class="btn-icon" onclick="toggleCartDrawer()">✕</button>
+    </div>
+
+    <div class="cart-body" id="cartBody">
+      <!-- Dynamic Cart Items -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-summary-row" style="font-size: 0.85rem; color: var(--text-muted);">
+        <span>Estimated Tax (8%)</span>
+        <span>Included at checkout</span>
+      </div>
+      <div class="cart-summary-row cart-summary-total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" onclick="openCheckoutModal()">Proceed to Order Checkout 💳</button>
+    </div>
+  </aside>
+
+  <!-- MODALS OVERLAY -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal-content" id="quickViewModal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="quickViewModalBody"></div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal-content" id="checkoutModal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3 style="font-size: 1.4rem; margin-bottom: 6px;">Complete Your Bakery Order</h3>
+    <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 20px;">Choose pickup or local delivery schedule.</p>
+
+    <form onsubmit="submitCheckout(event)" style="display: flex; flex-direction: column; gap: 14px;">
+      <div class="form-group">
+        <label style="font-size: 0.85rem; font-weight: 700;">Full Name</label>
+        <input type="text" class="search-input" style="padding-left: 16px;" placeholder="e.g. Jane Doe" required />
+      </div>
+
+      <div class="form-group">
+        <label style="font-size: 0.85rem; font-weight: 700;">Order Type</label>
+        <select class="search-input" style="padding-left: 16px;">
+          <option>In-Store Pickup (Ready in 20 mins)</option>
+          <option>Local Express Delivery (Within 5 miles)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label style="font-size: 0.85rem; font-weight: 700;">Contact Phone / Email</label>
+        <input type="text" class="search-input" style="padding-left: 16px;" placeholder="(555) 000-0000" required />
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Confirm & Place Order ✨</button>
+    </form>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>

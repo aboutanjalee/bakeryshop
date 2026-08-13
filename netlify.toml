@@ -1,0 +1,33 @@
+# Netlify Configuration File
+
+[build]
+  # Publish directory containing static HTML, CSS, JS, and image assets
+  publish = "."
+  
+  # No build command is required for pure static website
+  command = ""
+
+[[headers]]
+  # Define security headers for all paths
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  # Cache optimization for static assets (images, CSS, JS)
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
